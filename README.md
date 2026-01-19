@@ -5,7 +5,7 @@ This python project explores a core concept of Game thoery known as Prisoner's D
 ## Scoring rules :
 - If both moves Cooperation both player gets 3 points each.
 - If both moves Defect then both the players get 1 point each 
-- If 1 player chooses to cooperate but other chooses to defect the player who defects gets 5 point and the player who cooperates gets no points i.1. 0 points.
+- If 1 player chooses to cooperate but other chooses to defect the player who defects gets 5 point and the player who cooperates gets no points i.e. 0 points.
 
 ## Stratergies :
 
