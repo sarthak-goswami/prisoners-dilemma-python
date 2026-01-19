@@ -1,6 +1,6 @@
 # Prisoner's dilemma 
 
-This python project explores a core concept of Game thoery known as Prisoner's Dilemma 
+This python project explores a core concept of Game theory known as Prisoner's Dilemma 
 
 ## Scoring rules :
 - If both moves Cooperation both player gets 3 points each.
